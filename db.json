@@ -1,0 +1,29 @@
+{
+  "todos": [
+    {
+      "title": "할일 1",
+      "completed": false,
+      "createdAt": "2026-03-24T02:41:18.367Z",
+      "id": "AqqhY-DA9ak"
+    },
+    {
+      "title": "완료 테스트 1",
+      "completed": false,
+      "createdAt": "2026-03-24T02:41:21.173Z",
+      "id": "p1A-lSw7EsA"
+    },
+    {
+      "title": "할일 2",
+      "completed": false,
+      "createdAt": "2026-03-24T02:41:24.314Z",
+      "id": "5iYSU_wQoQ8"
+    },
+    {
+      "title": "완료 테스트 2",
+      "completed": false,
+      "createdAt": "2026-03-24T02:41:26.897Z",
+      "id": "r3ZiyqIVzVQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
